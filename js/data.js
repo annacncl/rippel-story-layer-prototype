@@ -314,8 +314,8 @@ const STORIES = [
       "Tim Barr, Communities of Solutions Director at Methodist Healthcare Ministries, supports community coalitions across South Texas. He shares how his rural origins shape his work, the changes Prosperemos Juntos is creating, and how he practices hope.",
     image: "https://img.youtube.com/vi/0oPep3N5mIk/hqdefault.jpg",
     media: { type: "youtube", url: "https://www.youtube-nocookie.com/embed/0oPep3N5mIk", autoplay: false },
-    link: "https://www.youtube.com/watch?v=0oPep3N5mIk",
-    linkLabel: "Watch on YouTube →",
+    link: "https://rippel.org/insights/creating-belonging-where-it-matters-tim-barr-methodist-healthcare-ministries-of-south-texas-inc/",
+    linkLabel: "View on Stewards Rising →",
   },
   {
     id: "south-texas-video-hope-heals",
